@@ -95,14 +95,6 @@
     #music-toggle:hover { transform: translateY(-2px); background: var(--burgundy-soft); }
 
     /* ================= STAGE 1: ENVELOPE ================= */
-    .env-kicker {
-      font-family: 'Caveat', cursive;
-      font-size: 1.85rem;
-      color: var(--taupe);
-      margin-bottom: 4px;
-      text-align: center;
-    }
-
     .env-title {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: clamp(1.9rem, 5.5vw, 2.9rem);
@@ -197,7 +189,7 @@
       text-align: center;
     }
 
-    /* ================= STAGE 2: SCROLLABLE LETTER ================= */
+    /* ================= LETTER CARDS ================= */
     .letter-card {
       background: var(--paper);
       border: 1px solid var(--border);
@@ -298,10 +290,10 @@
 
     .section-title {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2.1rem, 5vw, 2.9rem);
+      font-size: clamp(1.9rem, 5vw, 2.7rem);
       font-weight: 600;
       color: var(--burgundy);
-      line-height: 1.15;
+      line-height: 1.2;
     }
 
     .divider {
@@ -404,7 +396,7 @@
       border-radius: 14px;
       padding: 38px 24px;
       max-width: 580px;
-      margin: 0 auto 48px;
+      margin: 0 auto 36px;
       text-align: center;
       box-shadow: var(--shadow);
     }
@@ -445,12 +437,36 @@
       color: var(--burgundy);
     }
 
-    footer {
+    .after-countdown-wrap {
       text-align: center;
-      padding: 16px 0 32px;
-      font-size: 0.85rem;
-      color: var(--taupe);
-      letter-spacing: 0.05em;
+      margin-bottom: 48px;
+    }
+
+    /* ================= STAGE 4: VIDEO ================= */
+    .video-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: clamp(24px, 5vw, 40px);
+      max-width: 680px;
+      width: 100%;
+      margin: 0 auto;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .video-wrap {
+      margin: 20px 0 28px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #1B1514;
+      box-shadow: 0 10px 26px rgba(43, 35, 33, 0.2);
+    }
+
+    .video-wrap video {
+      width: 100%;
+      max-height: 70vh;
+      display: block;
     }
 
     /* ================= PHOTO LIGHTBOX MODAL ================= */
@@ -507,17 +523,10 @@
       display: block;
     }
 
-    .modal-title {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.65rem;
-      color: var(--burgundy);
-      margin-bottom: 8px;
-    }
-
     .modal-text {
-      font-size: 0.98rem;
-      color: var(--ink-soft);
-      line-height: 1.7;
+      font-size: 1rem;
+      color: var(--ink);
+      line-height: 1.75;
     }
 
     #confetti-canvas {
@@ -610,65 +619,64 @@
     <div class="container">
 
       <div class="section-header">
-        <span class="section-kicker">tap any photo to expand</span>
-        <h2 class="section-title">Our Memory Board</h2>
+        <h2 class="section-title">Let’s watch my baby sayang yang so so comel grow up</h2>
         <div class="divider"></div>
       </div>
 
       <div class="pinboard">
         <!-- Photo 1 -->
-        <div class="pinned-photo" data-title="Memory 1 Title" data-desc="Write your description for photo 1 here." data-src="photo1.jpg">
+        <div class="pinned-photo" data-desc="Tengok nii my baby sayang waktu dia babyy, so sooo comel. Now pun sama comel sangat sangat tak berubah punn, hehe. Stay comel my baby sayangg, I love you so soo much!" data-src="photo1.jpg">
           <div class="pinned-img-wrap">
-            <img src="photo1.jpg" alt="Memory 1" onerror="this.style.display='none'; this.parentElement.textContent='Add photo1.jpg';" />
+            <img src="photo1.jpg" alt="Baby Syasya so soo comel" onerror="this.style.display='none'; this.parentElement.textContent='Add photo1.jpg';" />
           </div>
-          <p class="pinned-caption">Caption 1</p>
+          <p class="pinned-caption">Baby Syasya so soo comel</p>
         </div>
 
         <!-- Photo 2 -->
-        <div class="pinned-photo" data-title="Memory 2 Title" data-desc="Write your description for photo 2 here." data-src="photo2.jpg">
+        <div class="pinned-photo" data-desc="Baby sayaa besar dahh cikitt, tapi still baby jugakk and so soo comell. Comel jee baby yayang mainn tuu. Dah la rambut maggi hehehe. Rasa nak gigit je baby sebab comel sangat :)" data-src="photo2.jpg">
           <div class="pinned-img-wrap">
-            <img src="photo2.jpg" alt="Memory 2" onerror="this.style.display='none'; this.parentElement.textContent='Add photo2.jpg';" />
+            <img src="photo2.jpg" alt="Baby Syasya besar sikit" onerror="this.style.display='none'; this.parentElement.textContent='Add photo2.jpg';" />
           </div>
-          <p class="pinned-caption">Caption 2</p>
+          <p class="pinned-caption">Baby Syasya besar sikit</p>
         </div>
 
         <!-- Photo 3 -->
-        <div class="pinned-photo" data-title="Memory 3 Title" data-desc="Write your description for photo 3 here." data-src="photo3.jpg">
+        <div class="pinned-photo" data-desc="Aloo comel jee yayang buat piece sign. Mesti baby semangat nak gi belajar, dah laa oandai so soo much pulakk tuu. Nanti baby kita nanti pergi tadika mesti comel macam yayang nii :) Hehehe love youuu yayaangg" data-src="photo3.jpg">
           <div class="pinned-img-wrap">
-            <img src="photo3.jpg" alt="Memory 3" onerror="this.style.display='none'; this.parentElement.textContent='Add photo3.jpg';" />
+            <img src="photo3.jpg" alt="Baby Syasya masuk tadika yeayy" onerror="this.style.display='none'; this.parentElement.textContent='Add photo3.jpg';" />
           </div>
-          <p class="pinned-caption">Caption 3</p>
+          <p class="pinned-caption">Baby Syasya masuk tadika yeayy</p>
         </div>
 
         <!-- Photo 4 -->
-        <div class="pinned-photo" data-title="Memory 4 Title" data-desc="Write your description for photo 4 here." data-src="photo4.jpg">
+        <div class="pinned-photo" data-desc="Even dah besar punn baby still baby sayaa tauu hehe. Saya proud sangaatt dengan baby yayang sayaa for achieving the straight As and dapat scholarship, baby sayang sayaa so soo capable and hebat sangatt. Sayaa sayangg baby sayang sayaa so soo much :)" data-src="photo4.jpg">
           <div class="pinned-img-wrap">
-            <img src="photo4.jpg" alt="Memory 4" onerror="this.style.display='none'; this.parentElement.textContent='Add photo4.jpg';" />
+            <img src="photo4.jpg" alt="High school Syasya" onerror="this.style.display='none'; this.parentElement.textContent='Add photo4.jpg';" />
           </div>
-          <p class="pinned-caption">Caption 4</p>
+          <p class="pinned-caption">High school Syasya</p>
         </div>
 
         <!-- Photo 5 -->
-        <div class="pinned-photo" data-title="Memory 5 Title" data-desc="Write your description for photo 5 here." data-src="photo5.jpg">
+        <div class="pinned-photo" data-desc="Now punn I’m so soo proud of baby, and always pun tauu. Congratulations babyy dapat ATAR 93, yeayy. Saya tauu baby sayang sayaa pandai so soo much tauu. Dah laa baby saya so soo baikk, pandaii, hehe. Saya sayangg my one and only baby sayang saya." data-src="photo5.jpg">
           <div class="pinned-img-wrap">
-            <img src="photo5.jpg" alt="Memory 5" onerror="this.style.display='none'; this.parentElement.textContent='Add photo5.jpg';" />
+            <img src="photo5.jpg" alt="Syasya besarr dahh" onerror="this.style.display='none'; this.parentElement.textContent='Add photo5.jpg';" />
           </div>
-          <p class="pinned-caption">Caption 5</p>
+          <p class="pinned-caption">Syasya besarr dahh</p>
         </div>
 
         <!-- Photo 6 -->
-        <div class="pinned-photo" data-title="Memory 6 Title" data-desc="Write your description for photo 6 here." data-src="photo6.jpg">
+        <div class="pinned-photo" data-desc="Now we’re here baby!! Yeayy my baby sayang have grown so soo much dah. I will always be proud of my baby sayang, for what she have overcome, what she have achieved, and for everything she did and will do. Sebab saya tauu my baby never had it easy but baby always manage to pull through and be on top always. Saya always believe baby sayang saya in everything she do, because I know sayang saya is so so strong both in her body and heart and I will always stick with her now and forever. Saya sayangg my baby sayang so soo much <3" data-src="photo6.jpg">
           <div class="pinned-img-wrap">
-            <img src="photo6.jpg" alt="Memory 6" onerror="this.style.display='none'; this.parentElement.textContent='Add photo6.jpg';" />
+            <img src="photo6.jpg" alt="Syasya Now!!" onerror="this.style.display='none'; this.parentElement.textContent='Add photo6.jpg';" />
           </div>
-          <p class="pinned-caption">Caption 6</p>
+          <p class="pinned-caption">Syasya Now!!</p>
         </div>
       </div>
 
       <!-- Countdown -->
       <div class="countdown-card">
-        <span class="section-kicker">counting every second</span>
-        <h2 class="section-title" style="margin-bottom: 6px;">Until I See You Again</h2>
+        <span class="section-kicker">menunggu masa</span>
+        <h2 class="section-title" style="margin-bottom: 6px;">To See My Baby Sayang</h2>
         <div class="countdown-grid" id="countdown-display">
           <div class="time-box">
             <div class="time-value" id="cd-days">--</div>
@@ -687,19 +695,56 @@
             <div class="time-unit">Seconds</div>
           </div>
         </div>
-        <p class="countdown-date">8 January 2027 — see you soon, sweetheart</p>
+        <p class="countdown-date">8 Jan 2027 - Nanti kita jumpa tauu baby sayangg</p>
       </div>
 
-      <footer>Made with love for Syasya</footer>
+      <div class="after-countdown-wrap">
+        <button class="primary-btn" id="go-to-video">hey, we're not done yet!</button>
+      </div>
+
     </div>
   </section>
 
-  <!-- PHOTO LIGHTBOX MODAL -->
+  <!-- ================= STAGE 4: VIDEO ================= -->
+  <section id="stage-video" class="stage centered">
+    <div class="video-card">
+      <p class="letter-kicker">something special for you</p>
+      <h2 class="section-title">Press play, baby sayang</h2>
+
+      <div class="video-wrap">
+        <video id="special-video" src="video.mp4" controls playsinline preload="metadata">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <button class="primary-btn" id="go-to-final">Almost there, baby!</button>
+    </div>
+  </section>
+
+  <!-- ================= STAGE 5: FINAL LETTER ================= -->
+  <section id="stage-final" class="stage">
+    <div class="container">
+      <article class="letter-card">
+        <p class="letter-kicker">one last letter</p>
+        <h2 class="letter-heading">For My Baby Sayang</h2>
+
+        <p class="body-text">
+          [Send me your final letter text and I'll drop it right here!]
+        </p>
+
+        <p class="letter-signoff">
+          Forever yours,<br>
+          Azfar
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PHOTO LIGHTBOX MODAL (NO TITLE, DESCRIPTION ONLY) -->
   <div class="modal-backdrop" id="photo-modal">
     <div class="modal-box">
       <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
       <img src="" alt="Expanded memory" class="modal-photo" id="modal-photo" />
-      <h3 class="modal-title" id="modal-title"></h3>
       <p class="modal-text" id="modal-text"></p>
     </div>
   </div>
@@ -709,6 +754,7 @@
     const musicToggle = document.getElementById('music-toggle');
     const musicIcon = document.getElementById('music-icon');
     const musicLabel = document.getElementById('music-label');
+    const specialVideo = document.getElementById('special-video');
 
     function startMusic() {
       musicToggle.classList.add('visible');
@@ -727,6 +773,15 @@
         musicIcon.textContent = '❚❚';
         musicLabel.textContent = 'Pause song';
       } else {
+        bgSong.pause();
+        musicIcon.textContent = '▶';
+        musicLabel.textContent = 'Play song';
+      }
+    });
+
+    /* Pause background song automatically while the video plays */
+    specialVideo.addEventListener('play', () => {
+      if (!bgSong.paused) {
         bgSong.pause();
         musicIcon.textContent = '▶';
         musicLabel.textContent = 'Play song';
@@ -755,16 +810,26 @@
       launchConfetti();
     });
 
-    /* Lightbox for 6 Pinned Photos */
+    /* Stage 3 -> Stage 4 (Video) */
+    document.getElementById('go-to-video').addEventListener('click', () => {
+      showStage('stage-video');
+    });
+
+    /* Stage 4 -> Stage 5 (Final Letter) */
+    document.getElementById('go-to-final').addEventListener('click', () => {
+      specialVideo.pause();
+      showStage('stage-final');
+      launchConfetti();
+    });
+
+    /* Lightbox for 6 Pinned Photos (Description only) */
     const modal = document.getElementById('photo-modal');
     const modalPhoto = document.getElementById('modal-photo');
-    const modalTitle = document.getElementById('modal-title');
     const modalText = document.getElementById('modal-text');
 
     document.querySelectorAll('.pinned-photo').forEach(card => {
       card.addEventListener('click', () => {
         modalPhoto.src = card.dataset.src;
-        modalTitle.textContent = card.dataset.title;
         modalText.textContent = card.dataset.desc;
         modal.classList.add('open');
       });
